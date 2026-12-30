@@ -1,96 +1,44 @@
-*, *::before, *::after { box-sizing: border-box; }
-body, h1, h2, h3, p, ul { margin: 0; padding: 0; }
-ul { list-style: none; }
-
 :root {
-  --bg: #0f1115;
-  --fg: #e6e6e6;
-  --muted: #9aa0a6;
-  --accent: #4f9cf9;
-  --card: #1a1d24;
-  --maxw: 760px;
+  --bg: #ffffff;
+  --soft: #eef2f7;
+  --ink: #16233a;
+  --muted: #526078;
+  --accent: #1f4fbf;
+  --line: #d5dce7;
 }
 
-html { scroll-behavior: smooth; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+body { font: 1.075rem/1.65 "Source Sans 3", system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+.wrap { width: min(100% - 2.5rem, 860px); margin-inline: auto; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
-body {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background: var(--bg);
-  color: var(--fg);
-  line-height: 1.6;
-}
+.site-header { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--line); }
+nav { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: flex-end; padding-block: 0.9rem; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--accent); }
 
-.site-header {
-  position: sticky;
-  top: 0;
-  background: rgba(15, 17, 21, 0.85);
-  backdrop-filter: blur(8px);
-  padding: 1rem;
-  z-index: 10;
-}
-.site-header nav {
-  display: flex;
-  gap: 1rem;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-.site-header a {
-  color: var(--muted);
-  text-decoration: none;
-  font-size: 0.95rem;
-}
-.site-header a:hover { color: var(--fg); }
+.hero { background: var(--soft); padding-block: clamp(3.5rem, 10vw, 7rem); }
+h1, h2 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.15; }
+h1 { font-size: clamp(2.6rem, 8vw, 4.5rem); }
+.hero p { max-width: 32rem; margin-top: 1rem; font-size: 1.25rem; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.button { padding: 0.7rem 1.3rem; border: 2px solid var(--accent); border-radius: 4px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; }
+.button.secondary { background: transparent; color: var(--accent); }
 
-main {
-  max-width: var(--maxw);
-  margin: 0 auto;
-  padding: 2rem 1rem 4rem;
-}
+section { display: grid; grid-template-columns: 220px 1fr; gap: 1rem 2rem; padding-block: 3rem; border-bottom: 1px solid var(--line); }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.2rem; }
+dt { font-weight: 600; }
+dd { color: var(--muted); margin-bottom: 1rem; }
+article p { color: var(--muted); margin-block: 0.3rem 0.6rem; }
+footer { padding-block: 2rem; color: var(--muted); font-size: 0.95rem; }
 
-section { margin-bottom: 3.5rem; }
-h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; }
-h2 { font-size: 1.4rem; margin-bottom: 1rem; color: var(--accent); }
-h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
-
-#hero { padding: 2rem 0 1rem; }
-.tagline { color: var(--muted); font-size: 1.1rem; margin-top: 0.5rem; }
-.hero-links { display: flex; gap: 1rem; margin-top: 1.5rem; flex-wrap: wrap; }
-.hero-links a {
-  color: var(--accent);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
+@media (max-width: 640px) {
+  section { grid-template-columns: 1fr; }
+  nav { justify-content: flex-start; gap: 1rem; }
 }
-.hero-links a:hover { border-color: var(--accent); }
-
-.skills-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.skills-list li {
-  background: var(--card);
-  padding: 0.4rem 0.8rem;
-  border-radius: 6px;
-  font-size: 0.9rem;
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 1rem;
-}
-.project-card {
-  background: var(--card);
-  padding: 1rem;
-  border-radius: 10px;
-  border: 1px solid #23262e;
-}
-.badge {
-  display: inline-block;
-  font-size: 0.75rem;
-  color: var(--muted);
-  margin-top: 0.5rem;
-}
-
-footer {
-  text-align: center;
-  color: var(--muted);
-  font-size: 0.85rem;
-  padding: 2rem 0;
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
