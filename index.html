@@ -63,8 +63,18 @@ $developpeuse = [
     </div>
     <p id="arch-info" aria-live="polite">Présentation : écrans Filament et Livewire pour les administrateurs et les vendeurs.</p>
     <a class="btn" href="https://github.com/yaminaadjal02-create/marketplace-case-study">Lire l’étude de cas</a>
-    <!-- Avec l’accord écrit de l’employeur uniquement :
-    <a class="btn ghost" href="LIEN_DU_SITE">Voir la marketplace</a> -->
+    <button class="btn ghost" onclick="document.getElementById('apercu').showModal()">Jeter un œil</button>
+    <!-- Après accord écrit, retirer les signes de commentaire de la ligne suivante :
+    <a class="btn ghost" href="https://angemarket.dz" target="_blank" rel="noopener">Découvrir l’application</a>
+    -->
+    <p>V1 : WordPress / WooCommerce. Nouvelle version : Laravel.</p>
+    <dialog id="apercu">
+      <form method="dialog"><button class="btn">Fermer</button></form>
+      <p>Aperçu de l’application</p>
+      <img src="capture1.png" alt="Capture 1 de la marketplace" onerror="this.remove()">
+      <img src="capture2.png" alt="Capture 2 de la marketplace" onerror="this.remove()">
+      <img src="capture3.png" alt="Capture 3 de la marketplace" onerror="this.remove()">
+    </dialog>
   </article>
   <div class="grid">
     <article><h3>Gestion d’inventaire</h3><p>Stock en temps réel, rapports et alertes de seuil bas. Laravel, Keycloak, MySQL.</p></article>
