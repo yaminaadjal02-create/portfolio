@@ -1,65 +1,90 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yamina Adjal, développeuse web</title>
-  <meta name="description" content="Portfolio de Yamina Adjal, développeuse web.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adjal Yamina, développeuse Full-Stack Laravel</title>
+<meta name="description" content="Portfolio d’Adjal Yamina, ingénieure en informatique et développeuse Full-Stack Laravel / PHP.">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="wrap">
-      <a href="#about">À propos</a>
-      <a href="#skills">Compétences</a>
-      <a href="#projects">Projets</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<header><nav class="wrap">
+  <a class="logo" href="#top">&lt;AY /&gt;</a>
+  <a href="#about">À propos</a><a href="#journey">Parcours</a><a href="#projects">Projets</a><a href="#contact">Contact</a>
+</nav></header>
 
-  <div class="hero">
-    <div class="wrap">
-      <h1>Yamina Adjal</h1>
-      <p>Développeuse web en apprentissage. Je construis mes compétences projet après projet.</p>
-      <div class="actions">
-        <a class="button" href="#contact">Me contacter</a>
-        <a class="button secondary" href="https://github.com/yaminaadjal02-create">Voir mon GitHub</a>
-      </div>
-    </div>
+<div class="hero wrap" id="top">
+  <div>
+    <h1>Adjal Yamina</h1>
+    <p>Ingénieure en informatique et développeuse Full-Stack, spécialisée en Laravel et PHP.</p>
+    <a class="btn" href="#projects">Voir mes projets</a>
+    <a class="btn ghost" href="cv.pdf" download>Télécharger mon CV</a>
   </div>
+  <pre class="code"><code><i>&lt;?php</i>
+$developpeuse = [
+  <b>'nom'</b>   =&gt; <em>'Adjal Yamina'</em>,
+  <b>'poste'</b> =&gt; <em>'Full-Stack Laravel'</em>,
+  <b>'stack'</b> =&gt; [<em>'PHP'</em>, <em>'Filament'</em>,
+              <em>'Livewire'</em>, <em>'Docker'</em>],
+  <b>'base'</b>  =&gt; <em>'Boumerdès, Algérie'</em>,
+];</code></pre>
+</div>
 
-  <main class="wrap">
-    <section id="about">
-      <h2>À propos</h2>
-      <p>J’apprends le développement web et je mets en pratique HTML, CSS, JavaScript et Git sur des projets concrets.</p>
-    </section>
+<main class="wrap">
+<section id="about">
+  <h2>À propos</h2>
+  <p>Passionnée par le développement logiciel et la résolution de problèmes techniques, je conçois des applications backend, des architectures modulaires et des fonctionnalités complexes.</p>
+  <p>J’accorde une importance particulière à la qualité du code, à la maintenabilité, à la performance et à la fiabilité.</p>
+  <p>Mon objectif : continuer à évoluer comme Software Engineer et approfondir l’architecture logicielle.</p>
+  <ul class="tags"><li>Laravel 12</li><li>PHP 8.3</li><li>Filament v4</li><li>Livewire 3</li><li>API REST</li><li>PostgreSQL</li><li>MySQL</li><li>Redis</li><li>Meilisearch</li><li>Docker</li><li>WebSockets</li><li>JavaScript</li><li>Tailwind</li><li>Git</li></ul>
+</section>
 
-    <section id="skills">
-      <h2>Compétences</h2>
-      <dl>
-        <dt>Interfaces web</dt><dd>HTML, CSS, JavaScript</dd>
-        <dt>Outils</dt><dd>Git, GitHub</dd>
-      </dl>
-    </section>
+<section id="journey">
+  <h2>Parcours</h2>
+  <ol class="timeline">
+    <li><time>Depuis avril 2025</time><h3>Développeuse Laravel Full-Stack, EADN</h3><p>Développement d’applications métier à Alger.</p></li>
+    <li><time>Avril à juillet 2022</time><h3>Stage développement web, Sonatrach</h3><p>Application de gestion d’inventaire.</p></li>
+    <li><time>2017 à 2022</time><h3>Ingénieur en informatique</h3><p>Université M’hamed Bougara de Boumerdès.</p></li>
+    <li><time>2020 à 2022</time><h3>Master en technologie de l’information</h3><p>Université M’hamed Bougara de Boumerdès.</p></li>
+  </ol>
+</section>
 
-    <section id="projects">
-      <h2>Projets</h2>
-      <article>
-        <h3>Mon portfolio</h3>
-        <p>Site personnel adapté au mobile, versionné avec Git et publié avec GitHub Pages.</p>
-        <a href="https://github.com/yaminaadjal02-create/portfolio">Voir le code</a>
-      </article>
-    </section>
+<section id="projects">
+  <h2>Projets</h2>
+  <article class="featured">
+    <h3>Marketplace e-commerce multi-vendeurs</h3>
+    <p>Projet professionnel : architecture DDD, multi-tenant, interface FR/AR et temps réel.</p>
+    <div class="arch">
+      <button data-info="Présentation : écrans Filament et Livewire pour les administrateurs et les vendeurs." aria-pressed="true">Présentation</button>
+      <button data-info="Application : les cas d’usage qui orchestrent les actions métier.">Application</button>
+      <button data-info="Domaine : les règles métier, réparties en modules.">Domaine</button>
+      <button data-info="Infrastructure : PostgreSQL, Redis, Meilisearch et Reverb.">Infrastructure</button>
+    </div>
+    <p id="arch-info" aria-live="polite">Présentation : écrans Filament et Livewire pour les administrateurs et les vendeurs.</p>
+    <a class="btn" href="https://github.com/yaminaadjal02-create/marketplace-case-study">Lire l’étude de cas</a>
+    <!-- Avec l’accord écrit de l’employeur uniquement :
+    <a class="btn ghost" href="LIEN_DU_SITE">Voir la marketplace</a> -->
+  </article>
+  <div class="grid">
+    <article><h3>Gestion d’inventaire</h3><p>Stock en temps réel, rapports et alertes de seuil bas. Laravel, Keycloak, MySQL.</p></article>
+    <article><h3>Système expert KAPPA-PC</h3><p>Estimation de la perméabilité des sols non saturés. Python, PHP.</p></article>
+    <article><h3>Détection de communautés</h3><p>Optimisation de l’algorithme LFM pour les grands graphes. Python, Numba, DGL.</p></article>
+    <article><h3>Gestion de projets</h3><p>Application de bureau avec gestion des profils. C#, SQL.</p></article>
+    <article><h3>Gestion de bibliothèque</h3><p>Site web avec base de données. PHP, JavaScript, Java/JEE.</p></article>
+    <!-- Liens d’un projet, à ajouter dans son <article> :
+    <a href="LIEN_GITHUB">Code</a> <a href="LIEN_DEMO">Voir en ligne</a> -->
+  </div>
+</section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p><a href="mailto:yaminaadjal02@gmail.com">yaminaadjal02@gmail.com</a></p>
-    </section>
-  </main>
-
-  <footer class="wrap">© 2026 Yamina Adjal</footer>
-  <script src="script.js"></script>
+<section id="contact">
+  <h2>Travaillons ensemble</h2>
+  <a class="btn" href="mailto:yaminaadjal02@gmail.com">M’écrire</a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/yamina-adjal-210b44267">LinkedIn</a>
+  <a class="btn ghost" href="https://github.com/yaminaadjal02-create">GitHub</a>
+</section>
+</main>
+<footer class="wrap">© 2026 Adjal Yamina</footer>
+<script src="script.js"></script>
 </body>
 </html>
